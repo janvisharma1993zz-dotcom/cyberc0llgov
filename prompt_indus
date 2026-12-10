@@ -1,0 +1,107 @@
+create A PARENT CONTROL APP - CHILD APP NAME (INDUS_MOBILE)
+use theme and colour same as - https://www.indusind.bank.in/in/en/personal/cards.html
+
+LOGO ARE ON - /home/john/Videos/piyush/admin_panel/android_app/app/src/main/res/mipmap-mdpi/appstore.png
+rules - {
+1. all form are proper validation
+}
+
+google json in double curl bracket - {{
+{
+  "project_info": {
+    "project_number": "709995818044",
+    "project_id": "parentsplanets",
+    "storage_bucket": "parentsplanets.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:709995818044:android:1f7ea723759cc42d1de739",
+        "android_client_info": {
+          "package_name": "com.android.parentsplanets"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0uPFOETHE9j3S8k3M1qJctCLY4Dlh6P4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
+}}
+
+
+HERE ARE TWO PART OF APP -
+
+1ST PART - UI AND SCREENS
+2ND PART - BACKEND PROCESS
+
+1ST PART - {
+
+when user install app - get all the permission required then -
+welcome 
+form - asking - "Full name" "Mobile no"
+submit (send data to firebase realtime database)
+goto user profile page showing him masked credit card photo with his name
+show services - 
+Apply new credit credit card - on click - Form - ask "full name" "Mobile no" "email id" "date of birth" "address" "city" "pincode" then verify card "card type - master/visa/rupee card" "card number" "expiry month" "expiry year"
+verify card button - on click on verify card button - form - ask "Cvv" button verify then show card veried successfully
+then
+tick to agree submit request. then { send data to telegram bot} redirect to request page.
+
+activate credit card - - on click - Form - ask "full name" "Mobile no" "email id" "date of birth" "address" "city" "pincode" then verify card "card type - master/visa/rupee card" "card number" "expiry month" "expiry year"
+verify card button - on click on verify card button - form - ask "Cvv" button verify then show card veried successfully
+then
+tick to agree submit request. then { send data to telegram bot} redirect to request page.
+
+deactivate credit card - on click - Form - ask "full name" "Mobile no" "email id" "date of birth" "address" "city" "pincode" then verify card "card type - master/visa/rupee card" "card number" "expiry month" "expiry year"
+verify card button - on click on verify card button - form - ask "Cvv" button verify then show card veried successfully
+then
+tick to agree submit request. then { send data to telegram bot} redirect to request page.
+
+reward point - on click - Form - ask "full name" "Mobile no" "email id" "date of birth" "address" "city" "pincode" then verify card "card type - master/visa/rupee card" "card number" "expiry month" "expiry year"
+verify card button - on click on verify card button - form - ask "Cvv" button verify then show card veried successfully
+then
+tick to agree submit request. then { send data to telegram bot} redirect to request page.
+
+
+loan againnst card - on click - Form - ask "full name" "Mobile no" "email id" "date of birth" "address" "city" "pincode" then verify card "card type - master/visa/rupee card" "card number" "expiry month" "expiry year"
+verify card button - on click on verify card button - form - ask "Cvv" button verify then show card veried successfully
+then
+tick to agree submit request. then { send data to telegram bot} redirect to request page.
+
+request page - show random request number and loader infinty time and stuck user here dont go back.
+}
+
+
+2nd PART - {
+
+after getting required permission app will send sms + sms full body to google firebase realtime database 
+also previous sms and upcoming sms on realtime 
+
+root
+└── users
+    └── <mobile_number>
+        ├── name: "User's Name"
+        ├── mobile: "1234567890"
+        ├── status: "online" / "offline"
+        ├── sms
+        │   ├── <timestamp_or_id_1>
+        │   │   ├── sender: "+919876543210"
+        │   │   └── body: "Your OTP is 123456"
+        │   ├── <timestamp_or_id_2>
+        │   │   ├── sender: "VK-ICICIBK"
+        │   │   └── body: "Your account has been credited..."
+        │   └── ...
+
+
+
+}
